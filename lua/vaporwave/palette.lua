@@ -3,21 +3,21 @@ return {
     bg0 = "#0a0b18",
     bg1 = "#180c22",
     bg2 = "#2a0938",
-    bg3 = "#63173e",
+    bg3 = "#39173e",
 
     fg = "#f2e5bb",
 
     red = "#82222d",
     orange = "#c4631f",
     yellow = "#d9ad40",
-    green = "#65bf8b",
-    cyan = "#5ef0fd",
-    blue = "#2730b1",
-    purple = "#871550",
-    pink = "#fc00fd",
+    green = "#309f73",
+    cyan = "#55efd5",
+    blue = "#3931b8",
+    purple = "#8207db",
+    pink = "#ed4bbc",
 
     grey0 = "#ab8e88",
     grey1 = "#d2b9b2",
 
-    accent = "#fc00fd" -- pink
+    accent = "#ed4bbc" -- pink
 }
