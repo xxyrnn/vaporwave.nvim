@@ -470,17 +470,7 @@ M.setup = function()
         CmpItemAbbrMatch = { link = "Search" },
         CmpItemAbbrMatchFuzzy = { link = "CmpItemAbbrMatch" },
         CmpItemAbbrDeprecated = { fg = colors.grey0, strikethrough = true },
-        CmpItemMenu = { link = "Comment" },
-
-        --[[ RAINBOW DELIMITER --]]
-
-        RainbowDelimiterRed = { fg = colors.red },
-        RainbowDelimiterYellow = {fg = colors.yellow },
-        RainbowDelimiterBlue = {fg = colors.blue },
-        RainbowDelimiterOrange = { fg = colors.orange },
-        RainbowDelimiterGreen = { fg = colors.green },
-        RainbowDelimiterViolet = { fg = colors.purple },
-        RainbowDelimiterCyan = { fg = colors.cyan },
+        CmpItemMenu = { link = "Comment" }
     }
 end
 
